@@ -1,1 +1,3 @@
-Welcome to the isel-ps-notes wiki!
+[General Guidelines](general)
+
+[Project Proposal Guidelines](proposal)
