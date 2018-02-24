@@ -10,4 +10,6 @@
 
 | Week | Main outcomes | Risks and decisions to make | Next tasks |
 |---|---|---|---|
+| 3 |   |   |   |
+| 2 |   |   |   |
 | 1 | Project summary delivered. Regular meetings scheduled. | None | Start the progress report. Define the project's calendar |
